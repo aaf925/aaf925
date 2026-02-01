@@ -1,8 +1,10 @@
 ### 👋 Hola, soy Alejandro Avilés
 
-🎓 Estudiante de **Ingeniería Informática** en la **Universidad de Almería (UAL)** y **desarrollador Full Stack**, enfocado en crear aplicaciones **modernas, eficientes y bien estructuradas**.
+🎓 Estudiante de **Ingeniería Informática** en la **Universidad de Almería (UAL)**  
+📚 **Doble especialización en Ingeniería del Software y Tecnologías de la Información**
 
-Trabajo tanto el **frontend** como el **backend**, cuidando la arquitectura, el rendimiento y la calidad del código. Me gusta aprender haciendo y desarrollar proyectos reales.
+Desarrollador **Full Stack**, enfocado en crear aplicaciones **modernas, eficientes y bien estructuradas**.  
+Me gusta trabajar tanto el **frontend** como el **backend**, cuidando la arquitectura, el rendimiento y la calidad del código.
 
 - 🔭 Actualmente trabajando en: **Desarrollo Web y Desarrollo Móvil**
 - 💻 Stack principal: **Next.js, React, TypeScript, Node.js y Tailwind CSS**
